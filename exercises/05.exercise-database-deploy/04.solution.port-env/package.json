@@ -1,0 +1,10 @@
+{
+  "name": "exercises_05_exercise-database-deploy_04_solution_port-env",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch server.js",
+    "start": "bun server.js",
+    "test": "node --test"
+  }
+}

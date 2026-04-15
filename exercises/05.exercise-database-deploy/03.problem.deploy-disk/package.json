@@ -1,0 +1,10 @@
+{
+  "name": "exercises_05_exercise-database-deploy_03_problem_deploy-disk",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch server.js",
+    "start": "bun server.js",
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "exercises_04_exercise-sessions-apis_02_problem_api-me",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch server.js",
+    "start": "bun server.js",
+    "test": "node --test"
+  }
+}

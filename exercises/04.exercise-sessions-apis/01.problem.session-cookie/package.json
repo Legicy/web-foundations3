@@ -1,0 +1,10 @@
+{
+  "name": "exercises_04_exercise-sessions-apis_01_problem_session-cookie",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch server.js",
+    "start": "bun server.js",
+    "test": "node --test"
+  }
+}
